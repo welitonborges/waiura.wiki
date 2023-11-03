@@ -15,6 +15,7 @@ O vídeo mostra como criar um tag de disparo do pixel do Facebook em qualquer um
 
 Como ativar o pixel do facebook em uma página.
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/1Mu7Cqmy0qM/0.jpg)](https://www.youtube.com/watch?v=1Mu7Cqmy0qM)
 
 **2. Lead.**
 
